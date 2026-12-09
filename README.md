@@ -1,6 +1,6 @@
 ### Dhamo
 
-**AI Engineer · Cloud Platform Architect · Quality Engineering** · Copenhagen, Denmark
+**AI Orchestration - Solution Builder - Quality Engineering** · Copenhagen, Denmark
 
 #### Profile
 
