@@ -59,19 +59,6 @@ With today's AI tools, I can learn a new system or technology within one weekend
 - **Testing and quality:** Playwright · Vitest · Cypress · Selenium · Appium · Tosca · JMeter · API testing · accessibility testing
 - **Certification:** ISTQB Foundation Level
 
-#### Public projects
-
-| Project | Description |
-|---|---|
-| [web-quality-gate](https://github.com/dhamo-pk/web-quality-gate) | Quality gate for websites: browser-based checks of layout and colour, with thresholds derived from real defects |
-| [briefmark](https://github.com/dhamo-pk/briefmark) | Browser extension: saves bookmarks to the user's own Google Sheet, with optional AI summaries |
-| [terminal-card-lab](https://github.com/dhamo-pk/terminal-card-lab) | Test environment for Stripe Terminal card readers (sandbox) |
-| [arduino_esp32](https://github.com/dhamo-pk/arduino_esp32) | ESP32 as a Bluetooth LE device, tested end to end with Appium |
-| [pmog](https://github.com/dhamo-pk/pmog) | Project management (Kanban, backlog, sprints) with Google Sheets as the data store |
-| [xiaomi-tv-debloat](https://github.com/dhamo-pk/xiaomi-tv-debloat) | Reversible optimisation of an Android TV via ADB, including rollback scripts |
-
-The majority of my work consists of non-public client and product projects. Architecture details are available on request.
-
 #### Contact
 
 [LinkedIn](https://www.linkedin.com/in/dhamotharanpk/)
