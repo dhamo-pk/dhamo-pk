@@ -1,41 +1,64 @@
-### Hi, I'm Dhamo 👋
+### Dhamo
 
-**AI Engineer · Quality Architect · Product Builder**, based in Copenhagen.
+**AI Engineer · Cloud Platform Architect · Quality Engineering** · Copenhagen, Denmark
 
-I build AI-powered products, and the guardrails that keep them reliable. After a long career making sure software works before customers see it, across pharma, shipping, insurance, retail, publishing and finance, I now pair that tester's discipline with hands-on AI engineering: LLM integrations, voice and chat agents, and agentic coding workflows. Outside the day job I run **Vintek**, a one-person studio that designs, builds, deploys and runs production platforms end to end.
+#### Profile
 
-#### Highlights
+I design, build and operate AI-based products on secure and reliable cloud platforms. My background is in quality engineering and test automation. This background determines my approach: risks and failure scenarios are identified and addressed before a system goes into production.
 
-- Wired **AI text and voice agents** into a live direct-to-consumer brand
-- Integrate **multiple AI providers** (Anthropic, OpenAI, Groq, OpenRouter) behind one product, with bring-your-own-key
-- Build with **AI coding agents** every day, backed by quality gates so speed never skips testing
-- Shipped **production platforms** end to end as a solo builder, from design to running them, with fast mobile loads and high uptime, measured
-- Run a **multi-account AWS setup** hardened for security and compliance
-- Helped build a **volunteer-run dashboard** that matched COVID patients with hospital beds during the pandemic
+#### Areas of expertise
 
-#### What I work with
+**AI and LLM engineering**
+- Development and operation of voice and chat agents in production
+- Integration of several AI providers through a common interface, to avoid dependency on a single vendor
+- Retrieval pipelines (RAG) that keep the knowledge base of AI applications current
+- Data protection by design, including documented GDPR consent
 
-- **AI:** Anthropic Claude API · OpenAI · Groq · OpenRouter · voice and chat agents · prompt engineering · Claude Code and agentic workflows
-- **Frontend:** TypeScript · React · Next.js · Vite · Tailwind CSS · shadcn/ui · TanStack Query · Zustand · React Hook Form · Zod · i18n · Shopify Liquid · Chrome extensions
-- **Mobile:** React Native · Expo
-- **Backend and data:** Node.js · Hono · Express · Java · Python · PostgreSQL (Drizzle, Prisma) · DynamoDB · Supabase · Sanity · Stripe · Google Workspace APIs
-- **Cloud and DevOps:** AWS (Lambda, API Gateway, CloudFront, S3, DynamoDB, RDS, Cognito, SES, Secrets Manager, Route 53, IAM, Organizations, WAF) · Terraform · Docker · Cloudflare Workers · Vercel · GitHub Actions · Azure DevOps · Jenkins
-- **Testing and quality:** Playwright · Vitest · Testing Library · axe-core · Cypress · Selenium · Appium · Tosca · Bruno · Postman · REST-Assured · Karate · Cucumber · TestNG · JMeter · BrowserStack · ISTQB certified
-- **Hardware:** ESP32 · Arduino · Bluetooth LE
+**Cloud platform architecture (AWS)**
+- Multi-account AWS organisations with separate accounts per product and environment
+- Organisation-wide guardrails (SCPs) that cannot be bypassed by account administrators
+- Serverless architecture as the default, to keep operating costs proportional to usage
+- Infrastructure as code with Terraform
 
-#### Things I've built (public)
+**Identity and access management (IAM)**
+- Single sign-on for all users, with multi-factor authentication at every sign-in and time-limited sessions
+- No long-lived access keys and no individual IAM users, enforced by policy
+- Role-based access concept for owners, partners and employees
+- Central management of root accounts and a documented emergency access procedure
 
-| Project | What it does |
-|---|---|
-| [web-quality-gate](https://github.com/dhamo-pk/web-quality-gate) | Quality gate for marketing sites: browser probes check real painted layout and colour, with thresholds taken from defects that actually shipped |
-| [briefmark](https://github.com/dhamo-pk/briefmark) | Chrome extension that saves bookmarks to your own Google Sheet, with AI summaries from the provider you choose |
-| [terminal-card-lab](https://github.com/dhamo-pk/terminal-card-lab) | Test Stripe Terminal readers against approved, declined, expired and other card outcomes (sandbox only) |
-| [arduino_esp32](https://github.com/dhamo-pk/arduino_esp32) | An ESP32 board as a Bluetooth LE device, driven end to end by Appium tests |
-| [pmog](https://github.com/dhamo-pk/pmog) | Kanban, backlog and sprints with your Google Sheet as the database |
-| [xiaomi-tv-debloat](https://github.com/dhamo-pk/xiaomi-tv-debloat) | Reversible, no-root ADB debloat and tuning of an Android TV, with rollback scripts |
+**CI/CD and DevOps**
+- Automated deployments with GitHub Actions and key-free cloud authentication (OIDC)
+- Separate pipelines for development, staging and production
+- Container builds, automated smoke tests after each deployment, security scans and nightly checks
+- Planned and monitored CI budget
 
-Most of my client work lives in private repos. Ask me about it.
+**Quality engineering and test automation (SDET)**
+- Long-standing experience as SDET, test automation architect and test manager
+- Test automation for web, mobile, API and enterprise systems with Playwright, Cypress, Selenium, Appium and Tosca
+- Automated quality gates in every pipeline, fast test suites, automated accessibility and performance checks
 
-#### Find me
+**Developer productivity and AI-assisted development**
+- Own AI agent environment with project registry, security policies, safeguards against risky commands, specialised review agents and reusable skills
+- Command-line tools for project setup with the correct cloud access, health checks, cost monitoring and a weekly status report (failed builds, open reviews, expiring domains and certificates)
+
+#### Working principles
+
+- **Documented decisions.** Decisions and trade-offs are recorded in writing and remain traceable.
+- **Least privilege before automation.** Access is restricted first; the secure path is then made the simplest one.
+- **Completion means verified use.** Passing tests are an intermediate step. A task is complete when it works end to end in a real environment.
+- **Root cause before correction.** Every incident is analysed, its cause documented and the lesson made reusable.
+
+#### Technical skills
+
+With today's AI tools, I can learn a new system or technology within one weekend. The list below shows what I have already worked with in practice.
+
+- **AI:** Claude API · OpenAI · Groq · OpenRouter · LLM integration · voice agents · RAG · prompt engineering · agentic coding
+- **Cloud and platform:** AWS (Organizations, IAM Identity Center, SCPs, Lambda, API Gateway, CloudFront, Aurora DSQL, DynamoDB, RDS, Cognito, SES, WAF) · Terraform · Docker · Cloudflare Workers · Vercel
+- **CI/CD and DevOps:** GitHub Actions (OIDC) · Azure DevOps · Jenkins · infrastructure as code
+- **Software development:** TypeScript · React · Next.js · React Native · Node.js · Hono · Java · Python · PostgreSQL · Stripe
+- **Testing and quality:** Playwright · Vitest · Cypress · Selenium · Appium · Tosca · JMeter · API testing · accessibility testing
+- **Certification:** ISTQB Foundation Level
+
+#### Contact
 
 [LinkedIn](https://www.linkedin.com/in/dhamotharanpk/)
